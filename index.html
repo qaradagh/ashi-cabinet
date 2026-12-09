@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صنایع چوبی اشی کابین | طراحی و اجرای کابینت، کمد دیواری و تی‌وی وال در تبریز</title>
+  <meta name="description" content="به صنایع چوبی اشی کابین خوش آمدید. طراحی و اجرای تخصصی کابینت آشپزخانه، کمد دیواری و تی‌وی وال با برآورد آنلاین قیمت در تبریز - مدیریت آقای راسخی.">
+  <meta property="og:title" content="صنایع چوبی اشی کابین | ASHI CABINET">
+  <meta property="og:description" content="مشاهده گالری نمونه‌کارها، انتخاب متریال و رنگ و برآورد فوری قیمت کابینت و کمد دیواری در تبریز">
+  <meta property="og:image" content="./assets/images/hero-kitchen.jpg">
+  <link rel="icon" type="image/png" href="./assets/images/ashi-logo.png">
+  <!-- در صورت نیاز می‌توانید کد ۶ رقمی لایسنس فونت‌ایران خود را در متای زیر وارد کنید -->
+  <!-- <meta name="fontiran.com:license" content="XXXXXX"> -->
+  <link rel="stylesheet" href="./styles/fonts.css">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <!-- بوم بافت‌دار معماری، گرادینت نرم، گرین و دات‌های واکنش‌گرا به حرکت ماوس -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-gradient"></div>
+    <div class="ambient-grain"></div>
+    <canvas id="ambient-dots-canvas"></canvas>
+    <div class="ambient-ring ambient-ring-1"></div>
+    <div class="ambient-ring ambient-ring-2"></div>
+  </div>
+
+  <!-- نوار ناوبری اصلی -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="صفحه اصلی صنایع چوبی اشی کابین">
+        <div class="brand-logo-wrap">
+          <img src="./assets/images/ashi-logo.png" alt="لوگوی صنایع چوبی اشی کابین راسخی" class="brand-logo">
+        </div>
+        <div class="brand-titles">
+          <span class="brand-name-fa">صنایع چوبی اشی کابین</span>
+          <span class="brand-name-en"><strong>ASHI CABINET</strong> &bull; RASEKHI</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="#showcase" class="nav-link">خدمات</a>
+        <a href="#gallery" class="nav-link">گالری نمونه‌کار</a>
+        <a href="#colors-section" class="nav-link">نمونه رنگ‌ها</a>
+        <a href="#hardware-section" class="nav-link">یراق‌آلات</a>
+        <a href="#configurator" class="nav-link">محاسبه قیمت و سفارش</a>
+        <a href="#about" class="nav-link">درباره ما و تماس</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:09143718290" class="phone-pill" title="تماس با آقای راسخی">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>۰۹۱۴۳۷۱۸۲۹۰</span>
+        </a>
+        <a href="#configurator" class="btn btn-primary btn-sm">ثبت سفارش</a>
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" type="button" aria-label="باز کردن منو" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- منوی موبایل -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#showcase" class="mobile-nav-link">خدمات اشی کابین</a>
+      <a href="#gallery" class="mobile-nav-link">گالری نمونه‌کارها</a>
+      <a href="#colors-section" class="mobile-nav-link">پالت رنگ و روکش</a>
+      <a href="#hardware-section" class="mobile-nav-link">یراق‌آلات و تجهیزات</a>
+      <a href="#configurator" class="mobile-nav-link">محاسبه قیمت و سفارش</a>
+      <a href="#about" class="mobile-nav-link">مدیریت و آدرس در تبریز</a>
+      <a href="tel:09143718290" class="btn btn-primary mobile-call-btn">تماس مستقیم: ۰۹۱۴۳۷۱۸۲۹۰</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- بخش معرفی و خوشامدگویی (Hero به سبک Dark Interior) -->
+    <section class="hero" id="hero">
+      <div class="container hero-stage">
+        <div class="hero-watermark" aria-hidden="true">
+          <span>ASHI</span>
+          <span class="wm-light">CABINET</span>
+        </div>
+
+        <div class="hero-editorial">
+          <div class="hero-index-row">
+            <span class="hero-welcome-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>به صنایع چوبی اشی کابین خوش آمدید</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title" id="hero-slide-title">
+            هنر چوب و
+            <span class="hero-title-light">معماری مدرن</span>
+          </h1>
+
+          <p class="hero-subtitle" id="hero-slide-desc">
+            طراحی و اجرای تخصصی <strong>کابینت آشپزخانه، کمد دیواری و تی‌وی وال</strong> در تبریز با مدیریت <strong>آقای راسخی</strong>؛ همراه با انتخاب متریال، پالت رنگ و برآورد شفاف قیمت.
+          </p>
+
+          <div class="hero-learn-row">
+            <a href="#configurator" class="hero-dash-cta">
+              <span class="hero-dash-line" aria-hidden="true"></span>
+              <span>محاسبه حدود قیمت و ثبت سفارش</span>
+            </a>
+            <button type="button" class="btn btn-outline-light btn-sm" id="hero-showroom-btn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+              <span>نمایش گالری</span>
+            </button>
+          </div>
+
+          <div class="hero-micro-specs">
+            <div class="micro-spec">
+              <strong>۴ متریال تخصصی</strong>
+              <span>MDF، هایگلاس، انزو، پلی‌اورتان</span>
+            </div>
+            <span class="micro-sep" aria-hidden="true"></span>
+            <div class="micro-spec">
+              <strong>برآورد آنی قیمت</strong>
+              <span>بر اساس متراژ واقعی</span>
+            </div>
+            <span class="micro-sep" aria-hidden="true"></span>
+            <div class="micro-spec">
+              <strong>ضمانت کیفیت و اجرا</strong>
+              <span>مشاوره، ساخت و نصب حرفه‌ای</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-strip" id="hero-visual-strip" aria-label="گالری عمودی منتخب اشی کابین">
+          <!-- رندر داینامیک ۳ قاب عمودی با JS -->
+        </div>
+      </div>
+
+      <div class="container hero-bottom-bar">
+        <div class="hero-dots" id="hero-dots" role="tablist" aria-label="انتخاب اسلاید معرفی">
+          <!-- رندر با JS -->
+        </div>
+        <div class="hero-bottom-caption">طراحی اختصاصی و اجرای دقیق &bull; اشی کابین</div>
+        <button type="button" class="hero-next-slide" id="hero-next-btn" aria-label="اسلاید بعدی">
+          <span id="hero-counter">۰۱ / ۰۴</span>
+          <span class="hero-long-arrow" aria-hidden="true">
+            <svg viewBox="0 0 64 14" width="52" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M62 7H3M9 1L2 7l7 6"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- بخش کشویی عمودی مدرن (Vertical Expandable Showcase) -->
+    <section class="section showcase-section" id="showcase">
+      <div class="container">
+        <div class="section-watermark wm-light" aria-hidden="true">SERVICES</div>
+        <div class="section-header reveal">
+          <span class="section-eyebrow">۰۱. خدمات تخصصی</span>
+          <h2 class="section-title">دسته‌بندی خدمات و دکوراسیون چوبی</h2>
+          <p class="section-desc">
+            روی هر بخش قرار بگیرید یا لمس کنید تا به‌صورت کشویی باز شود و مستقیم به گالری یا فرم سفارش همان بخش بروید.
+          </p>
+        </div>
+
+        <div class="accordion-showcase reveal" id="accordion-showcase" role="list">
+          <!-- رندر با JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش گالری نمونه‌کارها -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-watermark" aria-hidden="true">PORTFOLIO</div>
+        <div class="gallery-top-bar reveal">
+          <div>
+            <span class="section-eyebrow">۰۲. گالری اختصاصی اشی کابین</span>
+            <h2 class="section-title">نمونه کارهای اجراشده و الگوهای منتخب</h2>
+            <p class="section-desc">
+              نمونه پروژه‌ها را با جزئیات متریال ببینید و با یک کلیک، سفارش خود را دقیقاً مطابق همان مدل آغاز کنید.
+            </p>
+          </div>
+        </div>
+
+        <div class="demo-notice reveal">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 16v-4M12 8h.01"/>
+          </svg>
+          <span>در نسخه آزمایشی فعلی، نمونه‌کارهای پیشنهادی برای نمایش ساختار گالری قرار گرفته‌اند و پس از تایید نهایی با عکس‌های پروژه‌های واقعی آقای راسخی جایگزین می‌شوند.</span>
+        </div>
+
+        <div class="gallery-filters reveal" id="gallery-filters" role="tablist" aria-label="فیلتر دسته‌بندی نمونه‌کارها">
+          <button type="button" class="filter-btn active" data-filter="all">همه بخش‌ها</button>
+          <button type="button" class="filter-btn" data-filter="kitchen">کابینت آشپزخانه</button>
+          <button type="button" class="filter-btn" data-filter="wardrobe">کمد دیواری</button>
+          <button type="button" class="filter-btn" data-filter="tvwall">تی‌وی وال</button>
+          <button type="button" class="filter-btn" data-filter="colors">نمونه رنگ‌ها</button>
+          <button type="button" class="filter-btn" data-filter="hardware">یراق‌آلات</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- رندر با JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش نمونه رنگ‌ها و متریال -->
+    <section class="section colors-section" id="colors-section">
+      <div class="container">
+        <div class="section-watermark wm-light" aria-hidden="true">PALETTE</div>
+        <div class="section-header reveal">
+          <span class="section-eyebrow">پالت رنگ و روکش</span>
+          <h2 class="section-title">نمونه رنگ‌های منتخب اشی کابین</h2>
+          <p class="section-desc">
+            هر رنگ را انتخاب کنید تا نمای سطح و کاربرد آن را ببینید؛ همچنین می‌توانید رنگ منتخب را مستقیماً به سفارش خود اضافه کنید.
+          </p>
+        </div>
+
+        <div class="colors-layout reveal">
+          <div class="swatches-grid" id="colors-explorer-grid">
+            <!-- رندر با JS -->
+          </div>
+
+          <aside class="color-preview-panel" id="color-preview-panel">
+            <div class="color-preview-slab" id="color-preview-slab">
+              <span class="slab-sheen"></span>
+            </div>
+            <div class="color-preview-info">
+              <span class="preview-group" id="preview-color-group">طرح چوب</span>
+              <h3 id="preview-color-name">سون اوک براق</h3>
+              <p id="preview-color-finish">سطح: چوب بلوط براق &bull; قابل اجرا در MDF، هایگلاس و کمد دیواری</p>
+              <div class="color-preview-actions">
+                <button type="button" class="btn btn-primary" id="use-preview-color-btn">
+                  انتخاب این رنگ در فرم سفارش
+                </button>
+              </div>
+              <small class="color-note">امکان ثبت رنگ دلخواه اختصاصی نیز در مرحله دوم سفارش وجود دارد.</small>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش یراق‌آلات و تجهیزات آشپزخانه -->
+    <section class="section hardware-section" id="hardware-section">
+      <div class="container">
+        <div class="section-watermark" aria-hidden="true">HARDWARE</div>
+        <div class="section-header reveal">
+          <span class="section-eyebrow">کیفیت پنهان در جزئیات</span>
+          <h2 class="section-title">یراق‌آلات و استانداردهای اجرایی آشپزخانه</h2>
+          <p class="section-desc">
+            دوام کابینت و کمد دیواری به کیفیت یراق، ضخامت رویه و دقت جانمایی تجهیزات وابسته است.
+          </p>
+        </div>
+
+        <div class="hardware-grid reveal" id="hardware-grid">
+          <!-- رندر با JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش محاسبه‌گر هوشمند قیمت و فرم سفارش مرحله‌ای -->
+    <section class="section configurator-section" id="configurator">
+      <div class="container">
+        <div class="section-watermark wm-light" aria-hidden="true">ESTIMATE</div>
+        <div class="section-header reveal">
+          <span class="section-eyebrow">استعلام آنلاین و ثبت سفارش</span>
+          <h2 class="section-title">محاسبه حدود قیمت و تنظیم سفارش اختصاصی</h2>
+          <p class="section-desc">
+            مشخصات پروژه خود را در ۴ قدم کوتاه انتخاب کنید تا برآورد قیمت به‌صورت لحظه‌ای محاسبه شود و پیش‌فاکتور آزمایشی برای آقای راسخی ارسال گردد.
+          </p>
+        </div>
+
+        <!-- نوار مراحل -->
+        <div class="wizard-steps reveal" id="wizard-steps" role="tablist">
+          <button type="button" class="step-pill active" data-step="1">
+            <span class="step-num">۱</span>
+            <span class="step-label">نوع پروژه و جنس</span>
+          </button>
+          <button type="button" class="step-pill" data-step="2">
+            <span class="step-num">۲</span>
+            <span class="step-label">انتخاب رنگ</span>
+          </button>
+          <button type="button" class="step-pill" data-step="3">
+            <span class="step-num">۳</span>
+            <span class="step-label">یراق و جزئیات</span>
+          </button>
+          <button type="button" class="step-pill" data-step="4">
+            <span class="step-num">۴</span>
+            <span class="step-label">متراژ و ثبت نهایی</span>
+          </button>
+        </div>
+
+        <div class="configurator-grid">
+          <!-- ستون فرم مرحله‌ای -->
+          <form class="wizard-form-card" id="order-form" novalidate>
+            <!-- نشانگر مدل انتخابی از گالری -->
+            <div class="selected-model-banner" id="selected-model-banner" hidden>
+              <div>
+                <span class="model-banner-label">مدل مرجع انتخاب‌شده از گالری:</span>
+                <strong id="selected-model-name"></strong>
+              </div>
+              <button type="button" class="clear-model-btn" id="clear-selected-model">حذف مدل</button>
+            </div>
+
+            <!-- مرحله ۱: نوع پروژه و متریال -->
+            <div class="wizard-panel active" data-step-panel="1">
+              <div class="field-block">
+                <h3 class="block-title">۱. چه محصولی نیاز دارید؟</h3>
+                <div class="choice-cards three-cols" id="category-choices">
+                  <label class="choice-card active">
+                    <input type="radio" name="category" value="kitchen" checked>
+                    <span class="choice-title">کابینت آشپزخانه</span>
+                    <span class="choice-meta">برآورد قیمت بر اساس محیط (متر)</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="category" value="wardrobe">
+                    <span class="choice-title">کمد دیواری</span>
+                    <span class="choice-meta">برآورد قیمت بر اساس متر مربع</span>
+                  </label>
+                  <label class="choice-card">
+                    <input type="radio" name="category" value="tvwall">
+                    <span class="choice-title">تی‌وی وال</span>
+                    <span class="choice-meta">طراحی اختصاصی و قیمت توافقی</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field-block">
+                <h3 class="block-title">۲. جنس متریال را انتخاب کنید</h3>
+                <div class="choice-cards two-cols" id="material-choices">
+                  <!-- رندر داینامیک با تعرفه متناسب با دسته انتخابی -->
+                </div>
+              </div>
+
+              <!-- بخش شرطی مخصوص کمد دیواری -->
+              <div class="conditional-block" id="wardrobe-specifics" hidden>
+                <div class="field-block">
+                  <h3 class="block-title">۳. ساختار کمد دیواری</h3>
+                  <div class="choice-cards two-cols">
+                    <label class="choice-card active">
+                      <input type="radio" name="wardrobeBody" value="frame" checked>
+                      <span class="choice-title">کمد دیواری چهارچوب</span>
+                      <span class="choice-meta">سبک‌تر و اقتصادی‌تر</span>
+                    </label>
+                    <label class="choice-card">
+                      <input type="radio" name="wardrobeBody" value="fullbody">
+                      <span class="choice-title">کمد دیواری بدنه‌دار</span>
+                      <span class="choice-meta">کلاف کامل مجزا و مستحکم‌تر</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="field-block">
+                  <h3 class="block-title">۴. نوع درب کمد دیواری</h3>
+                  <div class="choice-cards two-cols">
+                    <label class="choice-card active">
+                      <input type="radio" name="wardrobeDoor" value="sliding" checked>
+                      <span class="choice-title">درب ریلی</span>
+                      <span class="choice-meta">صرفه‌جویی در فضای اتاق</span>
+                    </label>
+                    <label class="choice-card">
+                      <input type="radio" name="wardrobeDoor" value="hinged">
+                      <span class="choice-title">درب بازشو (لولایی)</span>
+                      <span class="choice-meta">دسترسی کامل همزمان</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- مرحله ۲: انتخاب رنگ -->
+            <div class="wizard-panel" data-step-panel="2">
+              <div class="field-block">
+                <h3 class="block-title">رنگ و طرح روکش مورد نظر خود را انتخاب کنید</h3>
+                <p class="block-hint">رنگ‌های ساده، متالیک، بتنی و طرح چوب‌های طبیعی</p>
+                <div class="form-color-grid" id="form-color-grid">
+                  <!-- رندر با JS -->
+                </div>
+              </div>
+
+              <div class="field-block" id="custom-color-box" hidden>
+                <label class="input-label" for="custom-color-input">نام یا کد رنگ دلخواه خود را بنویسید:</label>
+                <input type="text" id="custom-color-input" class="text-input" placeholder="مثال: طوسی سوپرمات، سبز زیتونی یا ترکیب سفید و بلوط...">
+              </div>
+            </div>
+
+            <!-- مرحله ۳: یراق‌آلات و جزئیات -->
+            <div class="wizard-panel" data-step-panel="3">
+              <div class="field-block">
+                <h3 class="block-title">یراق‌آلات عمومی</h3>
+                <div class="two-col-selects">
+                  <div class="sub-field">
+                    <span class="sub-label">نوع لولا</span>
+                    <div class="segmented-control">
+                      <label class="seg-item active">
+                        <input type="radio" name="hinge" value="آرام‌بند" checked>
+                        <span>لولا آرام‌بند</span>
+                      </label>
+                      <label class="seg-item">
+                        <input type="radio" name="hinge" value="معمولی">
+                        <span>لولا معمولی</span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="sub-field">
+                    <span class="sub-label">نوع دستگیره</span>
+                    <div class="segmented-control">
+                      <label class="seg-item active">
+                        <input type="radio" name="handle" value="مخفی (بدون دستگیره)" checked>
+                        <span>مخفی (بدون دستگیره)</span>
+                      </label>
+                      <label class="seg-item">
+                        <input type="radio" name="handle" value="با دستگیره">
+                        <span>با دستگیره</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- جزئیات شرطی مخصوص کابینت آشپزخانه -->
+              <div id="kitchen-details-block">
+                <div class="field-block">
+                  <h3 class="block-title">مشخصات فنی بدنه و صفحه آشپزخانه</h3>
+                  <div class="two-col-selects">
+                    <div class="sub-field">
+                      <span class="sub-label">مابین کابینت (بین‌کابینتی)</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="backsplash" value="ماربل شیت" checked>
+                          <span>ماربل شیت</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="backsplash" value="MDF">
+                          <span>MDF</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field">
+                      <span class="sub-label">ضخامت صفحه رویه</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="countertop" value="۵ سانت" checked>
+                          <span>۵ سانت</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="countertop" value="۳ سانت">
+                          <span>۳ سانت</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field">
+                      <span class="sub-label">یونیت کمد زیر سینک</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="sinkUnit" value="PVC ضدآب" checked>
+                          <span>PVC ضدآب</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="sinkUnit" value="MDF">
+                          <span>MDF</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field">
+                      <span class="sub-label">کابینت / یونیت هوایی</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="upperCabinet" value="پلکانی (مدرن)" checked>
+                          <span>پلکانی (مدرن)</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="upperCabinet" value="ساده (کلاسیک)">
+                          <span>ساده (کلاسیک)</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field full-span">
+                      <span class="sub-label">کمد جزیره</span>
+                      <div class="segmented-control three-seg">
+                        <label class="seg-item active">
+                          <input type="radio" name="island" value="ندارد" checked>
+                          <span>جزیره ندارد</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="island" value="ساده">
+                          <span>جزیره ساده</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="island" value="کرو (منحنی)">
+                          <span>جزیره کرو (منحنی)</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field-block">
+                  <h3 class="block-title">جانمایی لوازم و تجهیزات آشپزخانه</h3>
+                  <div class="two-col-selects">
+                    <div class="sub-field">
+                      <span class="sub-label">نوع هود</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="hood" value="مخفی" checked>
+                          <span>هود مخفی</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="hood" value="روکار / مورب (تلویزیونی)">
+                          <span>تلویزیونی (مورب)</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field">
+                      <span class="sub-label">نوع اجاق گاز</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="stove" value="صفحه‌ای" checked>
+                          <span>گاز صفحه‌ای</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="stove" value="مبله">
+                          <span>گاز مبله</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field">
+                      <span class="sub-label">نوع سینک ظرفشویی</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="sink" value="توکار" checked>
+                          <span>سینک توکار</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="sink" value="روکار">
+                          <span>سینک روکار</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field">
+                      <span class="sub-label">جای سماور</span>
+                      <div class="segmented-control">
+                        <label class="seg-item active">
+                          <input type="radio" name="samovar" value="معمولی" checked>
+                          <span>معمولی</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="samovar" value="روگازی">
+                          <span>روگازی</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="sub-field full-span">
+                      <span class="sub-label">ابعاد جای یخچال</span>
+                      <div class="segmented-control three-seg">
+                        <label class="seg-item">
+                          <input type="radio" name="fridge" value="تک‌قلو">
+                          <span>تک‌قلو</span>
+                        </label>
+                        <label class="seg-item">
+                          <input type="radio" name="fridge" value="دوقلو">
+                          <span>دوقلو</span>
+                        </label>
+                        <label class="seg-item active">
+                          <input type="radio" name="fridge" value="ساید" checked>
+                          <span>ساید بای ساید</span>
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="appliances-checks">
+                    <span class="sub-label">کدام تجهیزات در طراحی کابینت جای‌گذاری شود؟ (چند انتخاب همزمان)</span>
+                    <div class="checkbox-chips">
+                      <label class="check-chip">
+                        <input type="checkbox" name="appliances" value="ماشین لباسشویی" checked>
+                        <span>ماشین لباسشویی</span>
+                      </label>
+                      <label class="check-chip">
+                        <input type="checkbox" name="appliances" value="ماشین ظرفشویی">
+                        <span>ماشین ظرفشویی</span>
+                      </label>
+                      <label class="check-chip">
+                        <input type="checkbox" name="appliances" value="فر توکار">
+                        <span>فر توکار</span>
+                      </label>
+                      <label class="check-chip">
+                        <input type="checkbox" name="appliances" value="مایکروفر">
+                        <span>مایکروفر</span>
+                      </label>
+                      <label class="check-chip">
+                        <input type="checkbox" name="appliances" value="کاور پکیج">
+                        <span>پکیج (کاور پکیج)</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="non-kitchen-note" id="non-kitchen-note" hidden>
+                <p>برای کمد دیواری و تی‌وی وال، انتخاب نوع لولا و دستگیره کافی است. در مرحله بعد ابعاد تقریبی و اطلاعات تماس را ثبت کنید.</p>
+              </div>
+            </div>
+
+            <!-- مرحله ۴: متراژ، برآورد و ثبت سفارش -->
+            <div class="wizard-panel" data-step-panel="4">
+              <div class="field-block">
+                <h3 class="block-title" id="dimension-block-title">محیط تقریبی آشپزخانه (به متر)</h3>
+                <p class="block-hint" id="dimension-block-hint">
+                  مجموع طول دیوارهایی که کابینت اجرا می‌شود را وارد کنید تا برآورد حدودی بر اساس استاندارد کارگاهی محاسبه شود.
+                </p>
+
+                <div class="dimension-input-row">
+                  <div class="number-input-wrap">
+                    <input type="number" id="dimension-input" class="text-input number-lg" min="1" max="200" step="0.5" value="10" placeholder="مثلاً ۱۰">
+                    <span class="unit-badge" id="dimension-unit">متر</span>
+                    <div class="number-steppers" aria-label="تنظیم متراژ">
+                      <button type="button" class="stepper-btn" id="dim-inc-btn" aria-label="افزایش متراژ">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                          <path d="M12 5v14M5 12h14"/>
+                        </svg>
+                      </button>
+                      <button type="button" class="stepper-btn" id="dim-dec-btn" aria-label="کاهش متراژ">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                          <path d="M5 12h14"/>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="preset-chips" id="dimension-presets">
+                    <button type="button" class="preset-chip" data-val="8">۸</button>
+                    <button type="button" class="preset-chip" data-val="10">۱۰</button>
+                    <button type="button" class="preset-chip" data-val="12">۱۲</button>
+                    <button type="button" class="preset-chip" data-val="15">۱۵</button>
+                  </div>
+                </div>
+
+                <div class="inline-price-banner" id="inline-price-banner">
+                  <!-- رندر محاسبه آنلاین با JS -->
+                </div>
+              </div>
+
+              <div class="field-block">
+                <h3 class="block-title">اطلاعات تماس جهت هماهنگی و بازدید</h3>
+                <div class="contact-form-grid">
+                  <div class="input-group">
+                    <label class="input-label" for="customer-name">نام و نام خانوادگی <span class="req">*</span></label>
+                    <input type="text" id="customer-name" class="text-input" placeholder="مثال: علی محمدی" required>
+                  </div>
+                  <div class="input-group">
+                    <label class="input-label" for="customer-phone">شماره موبایل <span class="req">*</span></label>
+                    <input type="tel" id="customer-phone" class="text-input ltr-input" placeholder="09141234567" maxlength="11" required>
+                  </div>
+                  <div class="input-group full-span">
+                    <label class="input-label" for="customer-district">محله یا محدوده در تبریز <span class="req">*</span></label>
+                    <input type="text" id="customer-district" class="text-input" placeholder="مثال: شهرک شهید مدنی، ولیعصر، ائل‌گلی، مرزداران..." required>
+                  </div>
+                  <div class="input-group full-span">
+                    <label class="input-label" for="customer-notes">توضیحات تکمیلی (اختیاری)</label>
+                    <textarea id="customer-notes" class="text-input" rows="3" placeholder="زمان مناسب تماس، توضیحات خاص درباره فضای آشپزخانه یا طرح مدنظر..."></textarea>
+                  </div>
+                </div>
+                <div class="form-error-msg" id="form-error-msg" hidden></div>
+              </div>
+            </div>
+
+            <!-- دکمه‌های ناوبری بین مراحل -->
+            <div class="wizard-nav-footer">
+              <button type="button" class="btn btn-outline" id="prev-step-btn" hidden>مرحله قبل</button>
+              <div class="wizard-nav-spacer"></div>
+              <button type="button" class="btn btn-primary" id="next-step-btn">مرحله بعد &larr;</button>
+              <button type="submit" class="btn btn-primary btn-lg" id="submit-order-btn" hidden>
+                ثبت نهایی سفارش و دریافت پیش‌فاکتور
+              </button>
+            </div>
+          </form>
+
+          <!-- ستون خلاصه زنده و برآورد قیمت -->
+          <aside class="live-summary-card" aria-label="خلاصه زنده سفارش و برآورد قیمت">
+            <div class="summary-header">
+              <div>
+                <span class="summary-eyebrow">پیش‌نمایش زنده سفارش</span>
+                <h3>خلاصه انتخاب‌های شما</h3>
+              </div>
+              <button type="button" class="saved-orders-trigger" id="open-saved-orders-btn" title="مشاهده سفارش‌های ثبت‌شده در این دستگاه">
+                <span>سفارش‌ها</span>
+                <span class="badge-count" id="saved-orders-count">۰</span>
+              </button>
+            </div>
+
+            <div class="summary-price-box" id="summary-price-box">
+              <!-- رندر داینامیک با JS -->
+            </div>
+
+            <dl class="summary-list" id="summary-list">
+              <!-- رندر داینامیک با JS -->
+            </dl>
+
+            <div class="summary-disclaimer">
+              این مبلغ برآورد حدودی بر اساس مشخصات اولیه است؛ قیمت قطعی پس از بازدید و اندازه‌گیری دقیق در محل توسط آقای راسخی اعلام می‌شود.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- بخش درباره مدیریت و آدرس در تبریز -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-watermark" aria-hidden="true">RASEKHI</div>
+        <div class="about-grid">
+          <div class="portrait-col reveal">
+            <div class="portrait-frame">
+              <img src="./assets/images/rasekhi-portrait.jpg" alt="آقای راسخی - مدیریت صنایع چوبی اشی کابین تبریز" class="portrait-img">
+              <div class="portrait-caption">
+                <strong>آقای راسخی</strong>
+                <span>مدیریت صنایع چوبی اشی کابین</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-eyebrow">مدیریت و کارگاه تولیدی</span>
+            <h2 class="section-title">درباره اشی کابین؛ تعهد در اجرا، دقت در جزئیات</h2>
+            <p class="about-lead">
+              در صنایع چوبی <strong>اشی کابین</strong> با مدیریت <strong>آقای راسخی</strong>، تمرکز ما تنها بر ساخت کابینت و کمد نیست؛ بلکه طراحی فضایی کاربردی، خوش‌ساخت و هماهنگ با سبک زندگی خانه شماست. از مشاوره صادقانه در انتخاب متریال تا اندازه‌گیری لیزری و نصب تمیز، همه مراحل با نظارت مستقیم انجام می‌شود.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <span class="contact-label">آدرس کارگاه و نمایشگاه:</span>
+                <p class="contact-value" id="workshop-address">تبریز، شهرک شهید مدنی (خانم گلی)، خیابان شهید چمران، پلاک ۲۸</p>
+                <div class="contact-card-actions">
+                  <button type="button" class="mini-action-btn" id="copy-address-btn">کپی آدرس</button>
+                  <a href="https://maps.google.com/?q=تبریز+شهرک+شهید+مدنی+خیابان+شهید+چمران+پلاک+28" target="_blank" rel="noopener noreferrer" class="mini-action-btn">مسیریابی روی نقشه</a>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-label">شماره تماس مستقیم و هماهنگی بازدید:</span>
+                <a href="tel:09143718290" class="contact-phone-big">۰۹۱۴۳۷۱۸۲۹۰</a>
+                <div class="contact-card-actions">
+                  <a href="tel:09143718290" class="mini-action-btn primary">تماس تلفنی</a>
+                  <a href="https://wa.me/989143718290" target="_blank" rel="noopener noreferrer" class="mini-action-btn">پیام در واتساپ</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="socials-row">
+              <a href="https://instagram.com/ashi_cabinet" target="_blank" rel="noopener noreferrer" class="social-pill" title="آیدی نمونه - قابل ویرایش در تنظیمات">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1"/>
+                </svg>
+                <span>اینستاگرام: <bdi dir="ltr">@ashi_cabinet</bdi></span>
+              </a>
+              <a href="https://t.me/ashi_cabinet" target="_blank" rel="noopener noreferrer" class="social-pill" title="آیدی نمونه - قابل ویرایش در تنظیمات">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+                <span>تلگرام: <bdi dir="ltr">@ashi_cabinet</bdi></span>
+              </a>
+              <span class="social-note">(لینک‌های شبکه‌های اجتماعی پس از اعلام آیدی دقیق جایگزین می‌شوند)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/images/ashi-logo.png" alt="لوگوی اشی کابین" class="footer-logo">
+        <div>
+          <strong>صنایع چوبی اشی کابین (آقای راسخی)</strong>
+          <p>تبریز، شهرک شهید مدنی (خانم گلی)، خیابان شهید چمران، پلاک ۲۸</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>موسیقی: <bdi dir="ltr">To Take... To Hold (Yanni)</bdi> &bull; نسخه پیش‌نمایش</span>
+        <a href="#top" class="back-to-top">بازگشت به بالا &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- مودال نمایشگاه تمام‌صفحه / Lightbox گالری -->
+  <div class="modal-backdrop" id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close-btn" id="lightbox-close" aria-label="بستن گالری">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="تصویر قبلی">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 18l6-6-6-6"/>
+          </svg>
+        </button>
+        <img src="" alt="" id="lightbox-img" class="lightbox-img">
+        <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="تصویر بعدی">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-info">
+        <div class="lightbox-meta-row">
+          <span class="lightbox-badge" id="lightbox-category"></span>
+          <span class="lightbox-counter" id="lightbox-counter">۱ / ۸</span>
+        </div>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-specs"></p>
+        <div class="lightbox-tags">
+          <span id="lightbox-material"></span>
+          <span id="lightbox-color"></span>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" class="btn btn-primary" id="lightbox-order-btn">
+            ثبت سفارش شبیه همین مدل
+          </button>
+          <button type="button" class="btn btn-outline-light" id="lightbox-close-secondary">بستن</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- مودال تایید سفارش و پیش‌فاکتور -->
+  <div class="modal-backdrop" id="order-modal" hidden role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+    <div class="invoice-dialog" id="printable-invoice">
+      <button type="button" class="modal-close-btn no-print" id="order-modal-close" aria-label="بستن پیش‌فاکتور">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="invoice-header">
+        <div class="invoice-brand">
+          <img src="./assets/images/ashi-logo.png" alt="لوگوی اشی کابین" class="invoice-logo">
+          <div>
+            <h3 id="order-modal-title">پیش‌فاکتور و خلاصه سفارش ثبت‌شده</h3>
+            <p>صنایع چوبی اشی کابین &bull; مدیریت: آقای راسخی (۰۹۱۴۳۷۱۸۲۹۰)</p>
+          </div>
+        </div>
+        <div class="invoice-code-box">
+          <span>کد پیگیری</span>
+          <strong id="invoice-code">AC-1001</strong>
+        </div>
+      </div>
+
+      <div class="invoice-body" id="invoice-body">
+        <!-- رندر جزئیات فاکتور با JS -->
+      </div>
+
+      <div class="invoice-actions no-print">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="send-whatsapp-btn">
+          ارسال این سفارش به واتساپ آقای راسخی
+        </a>
+        <button type="button" class="btn btn-secondary" id="copy-order-btn">
+          کپی کامل متن سفارش (مناسب روبیکا / تلگرام / پیامک)
+        </button>
+        <button type="button" class="btn btn-outline" id="print-invoice-btn">
+          چاپ / ذخیره PDF پیش‌فاکتور
+        </button>
+      </div>
+      <p class="invoice-foot-note no-print">
+        در نسخه آزمایشی فعلی (گیت‌هاب پیجز)، اطلاعات سفارش در این دستگاه نیز ذخیره شده و با دکمه‌های بالا مستقیماً برای آقای راسخی ارسال می‌شود.
+      </p>
+    </div>
+  </div>
+
+  <!-- مودال تاریخچه سفارش‌های آزمایشی ثبت‌شده -->
+  <div class="modal-backdrop" id="history-modal" hidden role="dialog" aria-modal="true" aria-labelledby="history-modal-title">
+    <div class="history-dialog">
+      <button type="button" class="modal-close-btn" id="history-modal-close" aria-label="بستن">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <div class="history-header">
+        <h3 id="history-modal-title">سفارش‌های آزمایشی ثبت‌شده در این مرورگر</h3>
+        <button type="button" class="mini-action-btn" id="clear-history-btn">پاک کردن تاریخچه</button>
+      </div>
+      <div class="history-list" id="history-list">
+        <!-- رندر با JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- موسیقی ملایم پس‌زمینه (فشرده‌سازی‌شده با کیفیت بالا و پخش تکرارشونده) -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="./assets/audio/ambient-light.webm" type="audio/webm; codecs=opus">
+    <source src="./assets/audio/ambient-light.mp3" type="audio/mpeg">
+  </audio>
+  <button type="button" class="music-fab" id="music-toggle-btn" aria-label="کنترل موسیقی پس‌زمینه" aria-pressed="false">
+    <span class="music-label" id="music-toggle-label">موسیقی ملایم</span>
+    <span class="music-eq" aria-hidden="true">
+      <i class="eq-bar"></i>
+      <i class="eq-bar"></i>
+      <i class="eq-bar"></i>
+    </span>
+  </button>
+
+  <!-- پیام اعلان (Toast) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+</body>
+</html>
