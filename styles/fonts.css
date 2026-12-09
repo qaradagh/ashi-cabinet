@@ -1,0 +1,210 @@
+/**
+ * فونت‌های اختصاصی پروژه:
+ * 1) Gilroy (وزن‌های Light و ExtraBold) برای متون انگلیسی و تایپوگرافی‌های پس‌زمینه
+ * 2) IRANSansX (نسخه نقطه پیوسته Dot4) برای متون و اعداد فارسی
+ */
+
+/* Gilroy - فقط برای حروف لاتین داخل متن‌های ترکیبی فارسی/انگلیسی */
+@font-face {
+  font-family: 'Gilroy Latin';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A;
+  src: url('../assets/fonts/gilroy/Gilroy-Light.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy Latin';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A;
+  src: url('../assets/fonts/gilroy/Gilroy-Light.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy Latin';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A;
+  src: url('../assets/fonts/gilroy/Gilroy-Light.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy Latin';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A;
+  src: url('../assets/fonts/gilroy/Gilroy-ExtraBold.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy Latin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A;
+  src: url('../assets/fonts/gilroy/Gilroy-ExtraBold.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy Latin';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A;
+  src: url('../assets/fonts/gilroy/Gilroy-ExtraBold.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy Latin';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  unicode-range: U+0041-005A, U+0061-007A;
+  src: url('../assets/fonts/gilroy/Gilroy-ExtraBold.otf') format('opentype');
+}
+
+/* Gilroy کامل برای عبارات انگلیسی و تایپوگرافی‌های بزرگ پس‌زمینه */
+@font-face {
+  font-family: 'Gilroy';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../assets/fonts/gilroy/Gilroy-Light.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/gilroy/Gilroy-Light.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/gilroy/Gilroy-ExtraBold.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../assets/fonts/gilroy/Gilroy-ExtraBold.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('../assets/fonts/gilroy/Gilroy-ExtraBold.otf') format('opentype');
+}
+
+/* خانواده فونت تجاری ایران‌سنس X (نسخه نقطه پیوسته - Dot4) */
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-ThinD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-ThinD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-UltraLightD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-UltraLightD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-LightD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-LightD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-RegularD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-RegularD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-MediumD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-MediumD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-DemiBoldD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-DemiBoldD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-BoldD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-BoldD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-ExtraBoldD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-ExtraBoldD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-BlackD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-BlackD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 950;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-ExtraBlackD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-ExtraBlackD4.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  font-style: normal;
+  font-weight: 1000;
+  font-display: swap;
+  src: url('../assets/fonts/woff2/IRANSansX-HeavyD4.woff2') format('woff2'),
+       url('../assets/fonts/woff/IRANSansX-HeavyD4.woff') format('woff');
+}
