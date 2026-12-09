@@ -1232,23 +1232,6 @@
   }
 
   function initModalsAndActions() {
-    const demoModal = document.getElementById('demo-notice-modal');
-    const closeDemoNotice = () => {
-      if (!demoModal) return;
-      demoModal.hidden = true;
-      document.body.style.overflow = '';
-    };
-    if (demoModal && !demoModal.hidden) {
-      document.body.style.overflow = 'hidden';
-      const demoCloseBtn = document.getElementById('demo-notice-close');
-      const demoAcceptBtn = document.getElementById('demo-notice-accept');
-      if (demoCloseBtn) demoCloseBtn.addEventListener('click', closeDemoNotice);
-      if (demoAcceptBtn) demoAcceptBtn.addEventListener('click', closeDemoNotice);
-      demoModal.addEventListener('click', (e) => {
-        if (e.target === demoModal) closeDemoNotice();
-      });
-    }
-
     const orderModal = document.getElementById('order-modal');
     document.getElementById('order-modal-close').addEventListener('click', closeInvoiceModal);
     orderModal.addEventListener('click', (e) => {
@@ -1285,7 +1268,6 @@
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        if (demoModal && !demoModal.hidden) closeDemoNotice();
         if (!document.getElementById('lightbox-modal').hidden) closeLightbox();
         if (!orderModal.hidden) closeInvoiceModal();
         if (!historyModal.hidden) {
