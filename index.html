@@ -24,6 +24,17 @@
     <div class="ambient-ring ambient-ring-2"></div>
   </div>
 
+  <!-- نوار اطلاع‌رسانی نسخه آزمایشی محدود ۲۴ ساعته -->
+  <div class="trial-top-bar no-print" role="status">
+    <div class="container trial-top-inner">
+      <span class="trial-dot" aria-hidden="true"></span>
+      <span>
+        <strong>نسخه آزمایشی و پیش‌نمایش موقت:</strong>
+        این وب‌سایت صرفاً جهت بررسی طراحی و عملکرد منتشر شده و تا <strong>۲۴ ساعت آینده</strong> از دسترس خارج خواهد شد.
+      </span>
+    </div>
+  </div>
+
   <!-- نوار ناوبری اصلی -->
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -902,6 +913,43 @@
       </div>
       <div class="history-list" id="history-list">
         <!-- رندر با JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- پنجره بزرگ اطلاع‌رسانی نسخه آزمایشی ۲۴ ساعته هنگام ورود -->
+  <div class="modal-backdrop demo-backdrop no-print" id="demo-notice-modal" role="dialog" aria-modal="true" aria-labelledby="demo-notice-title">
+    <div class="demo-dialog">
+      <button type="button" class="modal-close-btn" id="demo-notice-close" aria-label="بستن پیام آزمایشی">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="demo-dialog-badge">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <polyline points="12 6 12 12 16 14"/>
+        </svg>
+        <span>نسخه پیش‌نمایش و دمو &bull; اعتبار محدود ۲۴ ساعته</span>
+      </div>
+
+      <h2 class="demo-dialog-title" id="demo-notice-title">
+        سایت در مرحله آزمایشی است
+      </h2>
+
+      <p class="demo-dialog-lead">
+        این وب‌سایت صرفاً جهت بررسی، تست و ارزیابی کارفرما بارگذاری شده است و تا <strong>۲۴ ساعت آینده از دسترس خارج خواهد شد</strong>.
+      </p>
+
+      <div class="demo-dialog-note">
+        برای تحویل نهایی، فعال‌سازی دائمی وب‌سایت، ثبت مالکیت و اتصال به دامنه اختصاصی، پس از تایید طراحی جهت تسویه و تکمیل نهایی اقدام فرمایید.
+      </div>
+
+      <div class="demo-dialog-actions">
+        <button type="button" class="btn btn-primary demo-confirm-btn" id="demo-notice-accept">
+          متوجه شدم، مشاهده پیش‌نمایش آزمایشی
+        </button>
       </div>
     </div>
   </div>
