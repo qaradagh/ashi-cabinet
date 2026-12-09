@@ -266,40 +266,6 @@ textarea {
   color: var(--accent);
 }
 
-/* نوار دائمی اطلاع‌رسانی نسخه آزمایشی ۲۴ ساعته در بالای سایت */
-.trial-top-bar {
-  position: relative;
-  z-index: 61;
-  background: linear-gradient(90deg, rgba(42, 32, 22, 0.98) 0%, rgba(58, 43, 27, 0.98) 50%, rgba(42, 32, 22, 0.98) 100%);
-  border-bottom: 1px solid rgba(223, 157, 96, 0.36);
-  color: var(--ink-primary);
-  padding: 0.52rem 0.75rem;
-  font-size: 0.8rem;
-  line-height: 1.55;
-}
-
-.trial-top-inner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  text-align: center;
-}
-
-.trial-top-inner strong {
-  color: var(--accent);
-  font-weight: 700;
-}
-
-.trial-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 4px rgba(223, 157, 96, 0.18);
-  flex-shrink: 0;
-}
-
 /* Header - الهام گرفته از خطوط تمیز Dark Interior */
 .site-header {
   position: sticky;
@@ -1341,6 +1307,7 @@ textarea {
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
   cursor: pointer;
+  text-align: right;
   color: var(--ink-secondary);
   font-weight: 600;
   font-size: 0.88rem;
@@ -1443,8 +1410,11 @@ textarea {
   margin-top: 1.7rem;
 }
 
+/* تراز یکسان همه نوشته‌ها و تیترها با متن داخل کادرها */
 .block-title {
   margin: 0 0 0.75rem;
+  padding-inline: 1rem;
+  text-align: right;
   font-size: 1.02rem;
   font-weight: 700;
   color: var(--ink-primary);
@@ -1452,6 +1422,8 @@ textarea {
 
 .block-hint {
   margin: -0.35rem 0 0.9rem;
+  padding-inline: 1rem;
+  text-align: right;
   font-size: 0.84rem;
   font-weight: 300;
   color: var(--ink-secondary);
@@ -1474,6 +1446,8 @@ textarea {
   position: relative;
   display: flex;
   flex-direction: column;
+  align-items: stretch;
+  text-align: right;
   gap: 0.22rem;
   padding: 0.95rem 1rem;
   border-radius: var(--radius-sm);
@@ -1496,7 +1470,15 @@ textarea {
 .choice-card.active {
   border-color: var(--accent);
   background: rgba(223, 157, 96, 0.08);
-  box-shadow: 0 0 0 1px var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.choice-title,
+.choice-meta,
+.choice-rate {
+  display: block;
+  width: 100%;
+  text-align: right;
 }
 
 .choice-title {
@@ -1529,11 +1511,12 @@ textarea {
   display: flex;
   align-items: center;
   gap: 0.65rem;
-  padding: 0.65rem 0.75rem;
+  padding: 0.65rem 1rem;
   border-radius: var(--radius-sm);
   background: var(--bg-base);
   border: 1.5px solid var(--border-hairline);
   cursor: pointer;
+  text-align: right;
   transition: all 0.2s ease;
 }
 
@@ -1580,6 +1563,8 @@ textarea {
 
 .sub-label {
   display: block;
+  padding-inline: 1rem;
+  text-align: right;
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--ink-secondary);
@@ -1689,7 +1674,7 @@ textarea {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  padding: 0.42rem 0.95rem 0.42rem 0.45rem;
+  padding: 0.42rem 1rem 0.42rem 0.45rem;
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--border-hairline);
   background: var(--bg-base);
@@ -1703,7 +1688,7 @@ textarea {
 
 .text-input {
   width: 100%;
-  padding: 0.72rem 0.95rem;
+  padding: 0.72rem 1rem;
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--border-hairline);
   background: var(--bg-base);
@@ -1825,7 +1810,7 @@ textarea {
 
 .inline-price-banner {
   margin-top: 1rem;
-  padding: 1rem 1.15rem;
+  padding: 1rem;
   border-radius: var(--radius-sm);
   background: var(--bg-base);
   border: 1px solid var(--border-accent);
@@ -1861,6 +1846,8 @@ textarea {
 
 .input-label {
   display: block;
+  padding-inline: 1rem;
+  text-align: right;
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--ink-secondary);
@@ -1912,6 +1899,7 @@ textarea {
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.75rem;
+  padding-inline: 1rem;
   margin-bottom: 1.15rem;
 }
 
@@ -1949,7 +1937,7 @@ textarea {
 }
 
 .summary-price-box {
-  padding: 1.1rem;
+  padding: 1rem;
   border-radius: var(--radius-sm);
   background: var(--bg-base);
   border: 1px solid var(--border-hairline);
@@ -1979,6 +1967,7 @@ textarea {
 
 .summary-list {
   margin: 0;
+  padding-inline: 1rem;
   display: grid;
   gap: 0.55rem;
   font-size: 0.84rem;
@@ -2006,6 +1995,7 @@ textarea {
 
 .summary-disclaimer {
   margin-top: 1rem;
+  padding-inline: 1rem;
   font-size: 0.76rem;
   font-weight: 300;
   line-height: 1.65;
@@ -2555,82 +2545,6 @@ textarea {
   margin-bottom: 0.35rem;
 }
 
-/* پنجره بزرگ اطلاع‌رسانی نسخه آزمایشی ۲۴ ساعته در ورود به سایت */
-.demo-backdrop {
-  z-index: 120;
-}
-
-.demo-dialog {
-  position: relative;
-  width: min(94vw, 660px);
-  max-height: 92vh;
-  overflow-y: auto;
-  background: var(--bg-surface);
-  color: var(--ink-primary);
-  border: 1.5px solid var(--accent);
-  border-radius: var(--radius-md);
-  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(223, 157, 96, 0.14);
-  padding: 2.35rem 2.15rem 2rem;
-  text-align: center;
-}
-
-.demo-dialog-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.42rem 0.95rem;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  border: 1px solid var(--border-accent);
-  color: var(--accent);
-  font-size: 0.82rem;
-  font-weight: 700;
-  margin-bottom: 1.1rem;
-}
-
-.demo-dialog-title {
-  margin: 0 0 0.9rem;
-  font-size: clamp(1.45rem, 3.2vw, 2.05rem);
-  font-weight: 900;
-  line-height: 1.3;
-  color: var(--ink-primary);
-}
-
-.demo-dialog-lead {
-  margin: 0 auto 1.25rem;
-  max-width: 560px;
-  font-size: clamp(0.98rem, 1.8vw, 1.1rem);
-  line-height: 1.85;
-  color: var(--ink-secondary);
-}
-
-.demo-dialog-lead strong {
-  color: var(--accent);
-  font-weight: 800;
-}
-
-.demo-dialog-note {
-  padding: 0.95rem 1.15rem;
-  border-radius: var(--radius-sm);
-  background: var(--bg-base);
-  border: 1px solid var(--border-hairline);
-  color: var(--ink-secondary);
-  font-size: 0.88rem;
-  line-height: 1.75;
-  margin-bottom: 1.5rem;
-}
-
-.demo-dialog-actions {
-  display: flex;
-  justify-content: center;
-}
-
-.demo-confirm-btn {
-  padding: 0.85rem 1.85rem;
-  font-size: 0.95rem;
-  font-weight: 700;
-}
-
 /* دکمه شناور کنترل موسیقی ملایم */
 .music-fab {
   position: fixed;
@@ -2876,19 +2790,6 @@ textarea {
 
   .wizard-form-card {
     padding: 1.2rem;
-  }
-
-  .trial-top-bar {
-    font-size: 0.74rem;
-    padding: 0.48rem 0.65rem;
-  }
-
-  .demo-dialog {
-    padding: 2.3rem 1.25rem 1.55rem;
-  }
-
-  .demo-confirm-btn {
-    width: 100%;
   }
 
   .dimension-input-row {
