@@ -432,7 +432,7 @@ textarea {
   justify-content: space-between;
   padding-top: 3.4rem;
   padding-bottom: 2.2rem;
-  background: transparent;
+  background: linear-gradient(180deg, rgba(14, 14, 13, 0.36) 0%, rgba(16, 15, 14, 0.44) 100%);
   color: var(--ink-primary);
   overflow: hidden;
 }
@@ -727,8 +727,7 @@ textarea {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border-hairline);
+  padding-top: 0.9rem;
 }
 
 .hero-dots {
